@@ -1,0 +1,14 @@
+packages/cli/src/index.tsx
+  h_a0cb6711d943aa 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e841715c9a60e0456d3fd54d24583560640dfebf",
+  "prompts": {},
+  "humans": {
+    "h_a0cb6711d943aa": {
+      "author": "shenchao001 <shenchao001@zhongan.com>"
+    }
+  }
+}
