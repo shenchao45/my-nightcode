@@ -1,10 +1,16 @@
-import type { Command } from "./types.ts";
+import type { Command } from "./types";
 
 export const COMMANDS: Command[] = [
   {
     name: "new",
     description: "Start a new conversation",
     value: "/new",
+    action: ctx => {
+      ctx.toast.show({
+        message: "Starting new conversation...",
+        variant: "error"
+      })
+    }
   },
   {
     name: "agents",
