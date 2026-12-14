@@ -6,6 +6,7 @@ import {useCallback, useEffect, useRef} from "react";
 import {useRenderer} from "@opentui/react";
 import {useCommandMenu} from "./command-menu/use-command-menu.ts";
 import type {Command} from "./command-menu/types.ts";
+import {useToast} from "../providers/toast";
 
 type Props = {
   onSubmit: (text: string) => void;
@@ -21,7 +22,8 @@ export const TEXTAREA_KEY_BINDINGS: KeyBinding[] = [
 
 const InputBar = ({onSubmit, disabled = false}: Props) => {
   const textareaRef = useRef<TextareaRenderable>(null);
-  const onSubmitRef = useRef<() => void>(() => {});
+  const onSubmitRef = useRef<() => void>(() => {
+  });
   const renderer = useRenderer();
   const {
     showCommandMenu,
@@ -32,6 +34,8 @@ const InputBar = ({onSubmit, disabled = false}: Props) => {
     resolveCommand,
     setSelectedIndex,
   } = useCommandMenu();
+
+  const toast = useToast();
 
 
   const handleCommand = useCallback((
@@ -45,6 +49,7 @@ const InputBar = ({onSubmit, disabled = false}: Props) => {
     if (command.action) {
       command.action({
         exit: () => renderer.destroy(),
+        toast
       });
     } else {
       textarea.insertText(command.value + " ");
@@ -135,7 +140,7 @@ const InputBar = ({onSubmit, disabled = false}: Props) => {
                              selectedIndex={selectedIndex}
                              scrollRef={scrollRef}
                              onSelect={setSelectedIndex}
-                             onExecute={handleCommandExecute} />
+                             onExecute={handleCommandExecute}/>
               </box>
             )
           }
