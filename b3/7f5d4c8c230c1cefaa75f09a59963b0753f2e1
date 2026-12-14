@@ -1,0 +1,30 @@
+packages/cli/src/components/command-menu/types.ts
+  h_a0cb6711d943aa 1-2,5
+packages/cli/src/components/input-bar.tsx
+  h_a0cb6711d943aa 9,38,52
+  h_a0cb6711d943aa 25-26,39,143
+packages/cli/src/index.tsx
+  h_a0cb6711d943aa 5-6,10-12,16-20
+  h_a0cb6711d943aa 13-15
+packages/cli/src/components/command-menu/commands.tsx
+  h_a0cb6711d943aa 1,8-13
+packages/cli/src/providers/toast/index.tsx
+  h_a0cb6711d943aa 1-119
+packages/cli/src/providers/theme/index.tsx
+  h_a0cb6711d943aa 1-75
+packages/cli/src/providers/toast/types.ts
+  h_a0cb6711d943aa 1-9
+packages/cli/src/theme.ts
+  h_a0cb6711d943aa 1-568
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b37f5d4c8c230c1cefaa75f09a59963b0753f2e1",
+  "prompts": {},
+  "humans": {
+    "h_a0cb6711d943aa": {
+      "author": "shenchao001 <shenchao001@zhongan.com>"
+    }
+  }
+}
